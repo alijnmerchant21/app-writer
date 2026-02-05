@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aliasgar Merchant | Developer Advocate</title>
+
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --card: #12151b;
+      --text: #e6e8eb;
+      --muted: #9aa4b2;
+      --accent: #f02e65;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(
+        1200px 600px at 10% -10%,
+        rgba(240, 46, 101, 0.15),
+        transparent
+      ),
+      var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 80px 24px;
+    }
+
+    header {
+      margin-bottom: 64px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      color: var(--muted);
+    }
+
+    section {
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.03),
+        rgba(255, 255, 255, 0)
+      );
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 16px;
+    }
+
+    p {
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+
+    .links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .links a {
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      transition: all 0.2s ease;
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .links a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    footer {
+      margin-top: 64px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      .container {
+        padding: 48px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Aliasgar Merchant</h1>
+      <div class="subtitle">Curios Being · Developer Advocate · </div>
+    </header>
+
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I work at the intersection of open-source infrastructure and developer experience,
+        helping developers onboard, integrate, and ship production systems. My background
+        spans hands-on technical work, documentation, and community advocacy across modern
+        backend and platform tooling.
+      </p>
+    </section>
+
+    <section>
+      <h2>Why Appwrite</h2>
+      <p>
+        Appwrite appeals to me because it treats developer experience as a first-class product
+        concern. Its open-source foundation, clear APIs, and opinionated approach to backend
+        building remove unnecessary complexity without limiting flexibility. I’m excited by
+        how Appwrite empowers developers to move from idea to production faster, while still
+        understanding and owning the infrastructure beneath their applications.
+      </p>
+    </section>
+
+    <section>
+      <h2>Links</h2>
+      <div class="links">
+        <a href="https://ali-the-curios.uwu.ai" target="_blank">About Me</a>
+        <a href="https://github.com/alijnmerchant21" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/ali-the-curious/" target="_blank">LinkedIn</a>
+        <a href="#" target="_blank">Blog / Writing</a>
+      </div>
+    </section>
+
+    <footer>
+      Built with care · Hosted on Appwrite Sites
+    </footer>
+  </div>
+</body>
+</html>
